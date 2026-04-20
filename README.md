@@ -1,6 +1,5 @@
 # CapMerger 📊
 
-A desktop application for merging voltage-capacitance Excel datasets into a single aligned output file.  
 Built with **Python**, **Tkinter**, and **pandas**, CapMerger helps organise multiple measurement files, sort and reorder them, extract the required columns, and export a clean merged spreadsheet.
 
 ---
